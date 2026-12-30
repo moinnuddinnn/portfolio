@@ -1,0 +1,23 @@
+{
+  "name": "moin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.2.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "animejs": "^4.2.0",
+    "lenis": "^1.3.0",
+    "lucide-react": "^0.560.0",
+    "motion": "^12",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0"
+  }
+}
